@@ -1,1 +1,2 @@
-Welcome to the Nithub_blog wiki!
+Welcome to the Nithub_blog wiki. This guide would take you through how you can get started contributing to our blog. Our main focus involves articles on software development, machine learning, and emerging technologies. We accept how to guides, tutorials, etc. 
+every month, we have a theme for the month, which only changes when we need articles to align to a given event and on special occasions. We have a content bank which can be found [here](https://docs.google.com/document/d/103s_HPLwtwU-Gcc5Zss-w1pvgC8jlqL-qjho6_SsmnA/edit?usp=sharing). We work with technical writers and are always happy to welcome more
